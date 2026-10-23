@@ -8,12 +8,13 @@
   <a href="https://github.com/sponsors/amansingh909"><img src="https://img.shields.io/badge/sponsor-on%20GitHub-44D62C?style=for-the-badge&labelColor=111111&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor on GitHub"></a>
 </p>
 
-Keyglow lights the Razer BlackWidow V3 Tenkeyless on Linux the way Chroma Studio does on Windows. You stack effects as layers and they all play on the keyboard at once, so a colour wave can run underneath while keys twinkle on top and every key you press sends out a ripple.
+Keyglow lights Razer keyboards on Linux the way Chroma Studio does on Windows. You stack effects as layers and they all play on the keyboard at once, so a colour wave can run underneath while keys twinkle on top and every key you press sends out a ripple.
 
 It is two small programs. `keyglowd` starts at login, runs in the background and draws every frame. `keyglow` is the settings window, and you only open it when you want to change something. Closing it leaves the lighting running.
 
 ## Pages
 
+- [[Supported keyboards]] lists every model it runs on and how well key effects fit each one.
 - [[Installation]] covers what you need, installing from a release or from source, updating and removing it.
 - [[Effects]] lists the nine effects and every setting they have.
 - [[Setups and presets]] explains saved setups and opening Razer Chroma Studio presets.
@@ -25,7 +26,7 @@ It is two small programs. `keyglowd` starts at login, runs in the background and
 
 | | |
 |---|---|
-| Keyboard | Razer BlackWidow V3 Tenkeyless (USB ID `1532:0A24`) |
+| Keyboards | 92 Razer keyboards, laptops and keypads, tested on the BlackWidow V3 Tenkeyless |
 | You need | The OpenRazer driver and your user in the `plugdev` group |
 | Root | Not needed to install or run |
 | CPU | About 1 to 3% of one core while animating, nothing while still |
