@@ -1,19 +1,19 @@
 ## What you need
 
 - A Razer keyboard, laptop or keypad from the [[Supported keyboards]] list.
-- The OpenRazer kernel driver, `razerkbd`. The OpenRazer daemon can keep running next to Keyglow.
-- Your user in the `plugdev` group, so Keyglow can write to the keyboard's lighting files. Check with `id`, and log out and back in after you join the group.
+- The OpenRazer kernel driver, `razerkbd`, and ideally the OpenRazer daemon, which most installs start at login. Keyglow sends its frames through the daemon while it runs, and writes to the driver's files itself while it doesn't (see [[Performance]]).
+- Your user in the `plugdev` group, so the daemon or Keyglow can write to the keyboard's lighting files. Check with `id`, and log out and back in after you join the group.
 - Read access to the keyboard's input device, for Ripple and Reactive. The logged-in user normally has it already. Without it the lighting still works, but nothing reacts to keys.
 - Nothing else lighting this keyboard. Turn OpenRGB, Polychromatic and similar tools off for it, or the two will flicker against each other.
 - Linux 6.12 or newer is best. Older kernels work, but frames can lag when the computer is busy (see [[Performance]]).
 
 ## From a release
 
-The release download has both programs already built, so you don't need Rust. Download `keyglow-v0.2.1-x86_64-linux.tar.gz` from the [releases page](https://github.com/amansingh909/keyglow/releases/latest), then run:
+The release download has both programs already built, so you don't need Rust. Download `keyglow-v0.3.0-x86_64-linux.tar.gz` from the [releases page](https://github.com/amansingh909/keyglow/releases/latest), then run:
 
 ```sh
-tar xf keyglow-v0.2.1-x86_64-linux.tar.gz
-cd keyglow-v0.2.1-x86_64-linux
+tar xf keyglow-v0.3.0-x86_64-linux.tar.gz
+cd keyglow-v0.3.0-x86_64-linux
 ./install.sh --enable
 ```
 

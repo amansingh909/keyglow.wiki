@@ -27,9 +27,9 @@ It is two small programs. `keyglowd` starts at login, runs in the background and
 | | |
 |---|---|
 | Keyboards | 92 Razer keyboards, laptops and keypads, tested on the BlackWidow V3 Tenkeyless |
-| You need | The OpenRazer driver and your user in the `plugdev` group |
+| You need | The OpenRazer driver, ideally its daemon, and your user in the `plugdev` group |
 | Root | Not needed to install or run |
-| CPU | About 1 to 3% of one core while animating, nothing while still |
+| CPU | About 4% of one core while animating through the OpenRazer daemon, 1 to 3% without it, nothing while still |
 | Memory | Under 3 MB |
 | Tested on | Pop!_OS 24.04 with COSMIC on Wayland |
 | License | MIT |

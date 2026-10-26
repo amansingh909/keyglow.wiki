@@ -11,6 +11,12 @@ journalctl --user -u keyglowd
 - Check that you're in the `plugdev` group with `id`. After joining it, log out and back in.
 - Unplug the keyboard and plug it back in. `keyglowd` looks for it again every 2 seconds.
 
+The status line at the bottom of the window also shows how the frames reach the keyboard: `through the OpenRazer daemon`, or the driver's folder under `/sys` while the daemon isn't running. Check the daemon with `systemctl --user status openrazer-daemon`. If it runs but can't be used, the status line says why after `OpenRazer daemon not used:`, and `keyglowd` tries it again later.
+
+## Other Razer devices change while Keyglow runs
+
+OpenRazer's effect sync is on, and it hands the keyboard's custom mode on to your other Razer devices, such as a mouse, with every frame. Turn effect sync off in Polychromatic, or set `sync_effects_enabled = False` in `~/.config/openrazer/razer.conf` and restart the daemon. The status line at the bottom of the window says when sync is on.
+
 ## The lighting flickers or keeps changing back
 
 Another program is lighting the keyboard as well. Turn OpenRGB, Polychromatic or any other lighting tool off for this keyboard. The OpenRazer daemon on its own is fine.
