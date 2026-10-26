@@ -9,11 +9,11 @@
 
 ## From a release
 
-The release download has both programs already built, so you don't need Rust. Download `keyglow-v0.2.0-x86_64-linux.tar.gz` from the [releases page](https://github.com/amansingh909/keyglow/releases/latest), then run:
+The release download has both programs already built, so you don't need Rust. Download `keyglow-v0.2.1-x86_64-linux.tar.gz` from the [releases page](https://github.com/amansingh909/keyglow/releases/latest), then run:
 
 ```sh
-tar xf keyglow-v0.2.0-x86_64-linux.tar.gz
-cd keyglow-v0.2.0-x86_64-linux
+tar xf keyglow-v0.2.1-x86_64-linux.tar.gz
+cd keyglow-v0.2.1-x86_64-linux
 ./install.sh --enable
 ```
 
@@ -41,7 +41,7 @@ The installer builds a release version first, at low priority and with at most 4
 
 - Copies `keyglowd` and `keyglow` to `~/.local/bin`.
 - Installs the login service at `~/.config/systemd/user/keyglowd.service`.
-- Adds Keyglow to your app launcher.
+- Adds Keyglow to your app launcher, with its icon.
 - With `--enable`, starts the lighting now and at every login. Without it nothing starts, and you can turn it on later with `systemctl --user enable --now keyglowd`.
 
 ## Updating
@@ -62,4 +62,4 @@ The settings window shows the same thing in its status line, along with whether 
 ./install.sh --uninstall
 ```
 
-This stops and disables the service and removes the programs, the service file and the launcher entry. Your settings in `~/.config/keyglow` are kept. Delete that folder as well if you want them gone.
+This stops and disables the service and removes the programs, the service file, the launcher entry and the icon. Your settings in `~/.config/keyglow` are kept. Delete that folder as well if you want them gone.

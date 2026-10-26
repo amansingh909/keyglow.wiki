@@ -17,7 +17,7 @@ Another program is lighting the keyboard as well. Turn OpenRGB, Polychromatic or
 
 ## Ripple and Reactive don't react to keys
 
-`keyglowd` can't read the keyboard's key events. Your user needs read access to the `usb-Razer_Razer_BlackWidow_V3_Tenkeyless-*event-kbd` links in `/dev/input/by-id` and the devices they point to. The desktop usually gives the logged-in user that access, and joining the `input` group is another way to get it.
+`keyglowd` can't read the keyboard's key events. Your user needs read access to the `usb-Razer_*event-kbd` links for your keyboard in `/dev/input/by-id` and the devices they point to. The desktop usually gives the logged-in user that access, and joining the `input` group is another way to get it.
 
 Also check that the setup has a Ripple or Reactive layer that is switched on, with its opacity above 0.
 
